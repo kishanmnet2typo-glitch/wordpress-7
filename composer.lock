@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "34d6bab70600bef85b5108c60a73152a",
+    "content-hash": "3e3b07b987e08c23d1cdee13746d8753",
     "packages": [
         {
             "name": "composer/installers",
@@ -1054,6 +1054,37 @@
                 "source": "https://plugins.svn.wordpress.org/child-theme-configurator"
             },
             "time": "2025-06-10T02:45:00+00:00"
+        },
+        {
+            "name": "wp-plugin/elementor",
+            "version": "3.35.7",
+            "source": {
+                "type": "svn",
+                "url": "https://plugins.svn.wordpress.org/elementor/",
+                "reference": "tags/3.35.7"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://downloads.wordpress.org/plugin/elementor.3.35.7.zip"
+            },
+            "require": {
+                "composer/installers": "~1.0|~2.0"
+            },
+            "type": "wordpress-plugin",
+            "notification-url": "https://wp-packages.org/downloads",
+            "authors": [
+                {
+                    "name": "Elementor"
+                }
+            ],
+            "description": "The Elementor Website Builder has it all: drag and drop page builder, pixel perfect design, mobile responsive editing, and more. Get started now!",
+            "homepage": "https://elementor.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash",
+            "support": {
+                "changelog": "https://wordpress.org/plugins/elementor/#developers",
+                "issues": "https://wordpress.org/support/plugin/elementor",
+                "source": "https://plugins.svn.wordpress.org/elementor"
+            },
+            "time": "2026-03-11T11:25:00+00:00"
         },
         {
             "name": "wp-theme/hello-elementor",
